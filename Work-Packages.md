@@ -1,4 +1,3 @@
-# Work Packages
 [Google Sheets WPs](https://docs.google.com/spreadsheets/d/1LPhqBgEvyG5w5QXx-F2VlyvZC8UiihYmpcvWvAtIoOI/edit#gid=445300799)
 |  |           Work Package                                               | Υπεύθυνος       |
 |---------------|----------------------------------------------------------|-----------------|
