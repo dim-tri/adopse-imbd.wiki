@@ -1,5 +1,5 @@
 # Work Packages
-
+[Google Sheets WPs](https://docs.google.com/spreadsheets/d/1LPhqBgEvyG5w5QXx-F2VlyvZC8UiihYmpcvWvAtIoOI/edit#gid=445300799)
 |  |           Work Package                                               | Υπεύθυνος       |
 |---------------|----------------------------------------------------------|-----------------|
 | WP1           | Database Management, Data Manipulation & Processing      | Στουγιάννου     |
@@ -12,4 +12,4 @@
 | WP8           | User Experience - Evaluation                             | Μαλίκης         |
 | WP9           | Presentation                                             | Χατζηπουργάνης  |
 
-[Google Sheets WPs](https://docs.google.com/spreadsheets/d/1LPhqBgEvyG5w5QXx-F2VlyvZC8UiihYmpcvWvAtIoOI/edit#gid=445300799) | [Functional Requirements](https://docs.google.com/spreadsheets/d/1LPhqBgEvyG5w5QXx-F2VlyvZC8UiihYmpcvWvAtIoOI/edit#gid=0)
+[Functional Requirements](https://github.com/dim-tri/adopse-imbd/wiki/Functional-Requirements)
