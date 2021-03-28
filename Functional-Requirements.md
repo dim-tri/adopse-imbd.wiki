@@ -1,4 +1,5 @@
-Full FRs: [Google Sheets](https://docs.google.com/spreadsheets/d/1LPhqBgEvyG5w5QXx-F2VlyvZC8UiihYmpcvWvAtIoOI/edit#gid=0)
+Full FRs Table: [Google Sheets](https://docs.google.com/spreadsheets/d/1LPhqBgEvyG5w5QXx-F2VlyvZC8UiihYmpcvWvAtIoOI/edit#gid=0)
+
 | WP  | ΠΕΡΙΓΡΑΦΗ ΑΠΑΙΤΗΣΗΣ                                                                                                                                                                                                        |
 |-----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | WP1 | Σχεδίαση και δημιουργία  της βάσης δεδομένων σε MySQL. Δημιουργία διαγράμματος ER και κώδικα DDL                                                                                                                           |
@@ -33,3 +34,5 @@ Full FRs: [Google Sheets](https://docs.google.com/spreadsheets/d/1LPhqBgEvyG5w5Q
 | WP8 | Αποτελέσματα-Βελτιώσεις.Καταγραφή όλων των εντυπώσεων του χρήστη απο την εμπειρία πλοήγησης στην εφαρμογή αναφέροντας και άλλα πράγματα που θα ήθελε να προστεθούν ώστε να γίνει πιο ολοκληρωμένη η εφαρμογή               |
 | WP9 |                                                                                                                                                                                                                            |
 | WP9 |                                                                                                                                                                                                                            |
+
+[Work Packages](https://github.com/dim-tri/adopse-imbd/wiki/Work-Packages)
