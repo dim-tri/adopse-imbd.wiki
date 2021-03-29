@@ -1,3 +1,3 @@
 ### ER Diagram
-![](development/ERdiagram.jpg)
+![](https://github.com/dim-tri/adopse-imbd/blob/main/development/ERdiagram.jpg)
 
