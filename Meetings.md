@@ -15,4 +15,4 @@
 ***
 
 Ολα τα πρακτικά των συναντήσεων: [Google Docs](https://docs.google.com/document/d/12U2KgnRXp4sL9Xc4FjdK-TcqVnNC-HS_dBNb6rbtSSw/edit)   
-_Υπέυθηνος: Χατζηπουργάνης Δημήτρης_
+_Υπεύθυνος: Χατζηπουργάνης Δημήτρης_
