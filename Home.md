@@ -1,11 +1,10 @@
-# ADOPSE-IMBD Project Home
-
+# ADOPSE-IMBD Project 
 ## Navigation
 
 * Team
-  * Roles
-  * Meetings
-  * Functional Requirements
-  * Work Packages
-* Research
+  * [Roles](https://github.com/dim-tri/adopse-imbd/wiki/Roles)
+  * [Meetings](https://github.com/dim-tri/adopse-imbd/wiki/Meetings)
+  * [Functional Requirements](https://github.com/dim-tri/adopse-imbd/wiki/Functional-Requirements)
+  * [Work Packages](https://github.com/dim-tri/adopse-imbd/wiki/Work-Packages)
+* [Research](https://github.com/dim-tri/adopse-imbd/wiki/Research)
 
