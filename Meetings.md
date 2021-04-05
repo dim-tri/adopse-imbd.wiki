@@ -12,6 +12,10 @@
 ### 4th Meeting - 26/3/2021 (5 Παρόντες)
 Συζήτηση αναφορικά με τα functional requirements που συγκέντρωσε ο καθένας και βελτιστοποίηση των περιγραφών 
 
+### 5th Meeting – 2/4/2021 (4 παρόντες)
+Συνάντηση για καθορισμό αρμοδιοτήτων για τη συνέχεια του project. 
+Συζήτηση για αλλαγή πλάνου ανάπτυξης ανά σελίδα (Login/register, Home page κτλ). Συζήτηση για guest user ή όχι, ποια σελίδα θα εμφανίζεται πρώτα (Home ή Register).
+
 ***
 
 Ολα τα πρακτικά των συναντήσεων: [Google Docs](https://docs.google.com/document/d/12U2KgnRXp4sL9Xc4FjdK-TcqVnNC-HS_dBNb6rbtSSw/edit)   
