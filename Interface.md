@@ -31,7 +31,7 @@ Text field Background Color: #f1faee (λευκό σχεδόν)
 Text Font Color: #1d3557 (σκούρο μπλε)
 Action Button Background Color: #ffcb05 (κίτρινο)
 
-### DarkMode
+### Dark Mode
 
 Main Background Color: #121212 (ανοιχτό μαύρο)
 Menu Color: #070707 (σκούρο μαύρο)
