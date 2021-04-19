@@ -1,5 +1,4 @@
 ### General
-
 Background Logo Color: #e63946 (κόκκινο ανοιχτό)
 Menu Font Size: 11,25pt
 App Font Family: Segoe UI
@@ -13,7 +12,6 @@ Title Font Size: 16pt
 Fields Font Size: 12pt
 
 ### Light Mode
-
 Main Background Color: #457b9c (ανοιχτό μπλε)
 Menu Color: #1d3557 (σκούρο μπλε)
 Search Bar Background Color: #f1faee (λευκό σχεδόν)
@@ -32,7 +30,6 @@ Text Font Color: #1d3557 (σκούρο μπλε)
 Action Button Background Color: #ffcb05 (κίτρινο)
 
 ### Dark Mode
-
 Main Background Color: #121212 (ανοιχτό μαύρο)
 Menu Color: #070707 (σκούρο μαύρο)
 Search Bar Background Color: #f1faee (λευκό σχεδόν)
