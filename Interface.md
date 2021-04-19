@@ -1,4 +1,4 @@
-# General
+### General
 
 Background Logo Color: #e63946 (κόκκινοανοιχτό)
 Menu Font Size: 11,25pt
@@ -12,7 +12,7 @@ Login/Register
 Title Font Size: 16pt
 Fields Font Size: 12pt
 
-# Light Mode
+### Light Mode
 
 Main Background Color: #457b9c (ανοιχτόμπλε)
 MenuColor: #1d3557 (σκούρο μπλε)
@@ -31,7 +31,7 @@ TextfieldBackground Color: #f1faee (λευκόσχεδόν)
 Text Font Color: #1d3557 (σκούρομπλε)
 Action Button Background Color: #ffcb05 (κίτρινο)
 
-# DarkMode
+### DarkMode
 
 Main Background Color: #121212 (ανοιχτόμαύρο)
 Menu Color: #070707 (σκούρομαύρο)
