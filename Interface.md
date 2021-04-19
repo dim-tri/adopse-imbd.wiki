@@ -19,7 +19,7 @@ Menu Color: #1d3557 (σκούρο μπλε)
 Search Bar Background Color: #f1faee (λευκό σχεδόν)
 Search Bar Font Color: #457b9c (σκούρο μπλε)
 
-### Homepage 
+### Homepage
 Movie Title Box Background Color: #1d3557 (σκούρο μπλε)
 Font Color: #f1faee (λευκό σχεδόν)
 Hover Movie Title Font Color: #a8dadc (γαλάζιο)
