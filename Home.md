@@ -8,4 +8,6 @@
 * [Research](https://github.com/dim-tri/adopse-imbd/wiki/Research)
 * [Database](https://github.com/dim-tri/adopse-imbd/wiki/Database)
 * [Interface](https://github.com/dim-tri/adopse-imbd/wiki/Interface)
+* [Highlights](https://github.com/dim-tri/adopse-imbd/wiki/Highlights)
+
 
