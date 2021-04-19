@@ -49,3 +49,5 @@ Icon Box Background Color: #102a43 (σκούρο γκρι-μπλε)
 Text field Background Color: #243b53 (γκρι-μπλε)
 Text Font Color: #f1faee (λευκό σχεδόν)
 Action Button Background Color: #143a74 (έντονο μπλε)
+
+Ο φάκελος που βρίσκονται τα γραφικά: https://drive.google.com/drive/folders/1p74_6qLp0lxw5KjpdUOn9tff62xgWwi5
