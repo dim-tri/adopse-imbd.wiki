@@ -1,1 +1,1 @@
-Το MOVIECLUB PROJECT αποτελεί μια Desktop εφαρμογή που υλοποιήθηκε σε Windows Forms #C .NET
+Το MOVIECLUB PROJECT αποτελεί μια Desktop εφαρμογή που υλοποιήθηκε σε Windows Forms #C .NET με τη χρήση της πλατφόρμας Visual Studio 2019, αποτελώντας ένα κλώνο της ιστοσελίδας https://www.imdb.com/ σύμφωνα με τις προδιαγραφές του μαθήματος Ανάπτυξη Ολοκληρωμένων Πληροφοριακών Συστημάτων.
