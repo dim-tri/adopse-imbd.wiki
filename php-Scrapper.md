@@ -1,2 +1,0 @@
-# [Database & Collection data - Στουγιάννου Κ.](https://docs.google.com/document/d/1-7V2XnPEMHhJzVkpUBuEU6qzz-GR4X-mTwPmangGU4k/edit)
-# [php Scrapping - Στουγιάννου Κ,](https://github.com/dim-tri/adopse-imbd/blob/main/development/Srcap_imdb.php)
