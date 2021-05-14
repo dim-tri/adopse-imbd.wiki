@@ -51,3 +51,4 @@ Text Font Color: #f1faee (λευκό σχεδόν)\
 Action Button Background Color: #143a74 (έντονο μπλε)
 
 Ο φάκελος που βρίσκονται τα γραφικά: [Graphics](https://drive.google.com/drive/folders/1p74_6qLp0lxw5KjpdUOn9tff62xgWwi5) 
+και ο γραφιστικός σχεδιασμός της εφαρμογής: [Layouts](https://drive.google.com/drive/folders/1b2RnSZapmexF5StYGbRoFxf922JhuK13?usp=sharing)
