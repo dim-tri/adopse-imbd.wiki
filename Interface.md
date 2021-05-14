@@ -33,8 +33,8 @@ Action Button Background Color: #ffcb05 (κίτρινο)
 
 ## Dark Mode
 
-Main Background Color: #121212 (ανοιχτόμαύρο)\
-Menu Color: #070707 (σκούρομαύρο)\
+Main Background Color: #121212 (ανοιχτό μαύρο)\
+Menu Color: #070707 (σκούρο μαύρο)\
 Search Bar Background Color: #f1faee (λευκό σχεδόν)\
 Search Bar Font Color: #070707 (σκούρο μαύρο)
 
@@ -52,3 +52,5 @@ Action Button Background Color: #143a74 (έντονο μπλε)
 
 Ο φάκελος που βρίσκονται τα γραφικά: [Graphics](https://drive.google.com/drive/folders/1p74_6qLp0lxw5KjpdUOn9tff62xgWwi5) 
 και ο γραφιστικός σχεδιασμός της εφαρμογής: [Layouts](https://drive.google.com/drive/folders/1b2RnSZapmexF5StYGbRoFxf922JhuK13?usp=sharing)
+
+Dark Mode UX/UI: [The definitive guide](https://uxdesign.cc/dark-mode-ui-design-the-definitive-guide-part-1-color-53dcfaea5129)
