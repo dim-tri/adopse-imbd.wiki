@@ -1,0 +1,1 @@
+Το MOVIECLUB PROJECT αποτελεί μια Desktop εφαρμογή που υλοποιήθηκε σε Windows Forms #C .NET
