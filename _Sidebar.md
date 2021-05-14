@@ -7,6 +7,6 @@
   * [Work Packages](https://github.com/dim-tri/adopse-imbd/wiki/Work-Packages)
 * [Research](https://github.com/dim-tri/adopse-imbd/wiki/Research)
 * [Database](https://github.com/dim-tri/adopse-imbd/wiki/Database)
-* [Data Collection](https://github.com/dim-tri/adopse-imbd/wiki/php-Scrapper)
+* [Data Collection](https://github.com/dim-tri/adopse-imbd/wiki/Data-Collection)
 * [Interface](https://github.com/dim-tri/adopse-imbd/wiki/Interface)
 * [Highlights](https://github.com/dim-tri/adopse-imbd/wiki/Highlights)
