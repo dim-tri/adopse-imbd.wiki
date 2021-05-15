@@ -1,4 +1,5 @@
-# ADOPSE-IMBD Project 
+# ADOPSE - MOVIECLUB PROJECT
+Το MOVIECLUB PROJECT αποτελεί μια Desktop εφαρμογή που υλοποιήθηκε σε Windows Forms #C .NET με τη χρήση της πλατφόρμας Visual Studio 2019, αποτελώντας ένα κλώνο της ιστοσελίδας https://www.imdb.com/ σύμφωνα με τις προδιαγραφές της εργασίας που αναλάβαμε στα πλαίσια του μαθήματος Ανάπτυξη Ολοκληρωμένων Πληροφοριακών Συστημάτων.
 ## Navigation
 * Team
   * [Roles](https://github.com/dim-tri/adopse-imbd/wiki/Roles)
