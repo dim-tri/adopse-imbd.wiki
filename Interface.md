@@ -54,3 +54,4 @@ Action Button Background Color: #143a74 (έντονο μπλε)
 και ο γραφιστικός σχεδιασμός της εφαρμογής: [Layouts](https://drive.google.com/drive/folders/1b2RnSZapmexF5StYGbRoFxf922JhuK13?usp=sharing)
 
 Dark Mode UX/UI: [The definitive guide](https://uxdesign.cc/dark-mode-ui-design-the-definitive-guide-part-1-color-53dcfaea5129)
+Αρχές σχεδίασης: [Design pronciples](https://cxl.com/blog/universal-web-design-principles)
