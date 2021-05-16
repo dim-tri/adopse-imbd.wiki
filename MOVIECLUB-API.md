@@ -1,6 +1,9 @@
 ## MOVIECLUB API
 An API that connects our movie database with the client application. It is hosted on the IHU student server.
 
+## SOURCE CODE
+https://github.com/dim-tri/adopse-imbd/tree/main/development/moviesApiTei
+
 ## ENDPOINTS
 ### Search for movies with the given query 
 https://users.iee.ihu.gr/~it144346/moviesApiTei/api/v1/movies.php?s=fla&pnum=0
