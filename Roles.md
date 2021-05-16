@@ -7,5 +7,3 @@
   * [Στουγιάννου Κωνσταντίνος](https://github.com/KwnstantinosSt)
 * UX/UI
   * [Χατζηπουργάνης Δημήτρης](https://github.com/dchatzip)
-* Testing
-  * [Τσώλας Θωμάς](https://github.com/thomtsol)
